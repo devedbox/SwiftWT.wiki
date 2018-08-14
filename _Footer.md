@@ -1,0 +1,1 @@
+Copyright © [devedbox@github](https://github.com/devedbox)
